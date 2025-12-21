@@ -1,0 +1,17 @@
+/* base */
+@import url("./base/reset.css");
+@import url("./base/variables.css");
+
+/* layout */
+@import url("./layout/header.css");
+
+/* components */
+@import url("./components/badges.css");
+@import url("./components/carousel.css");
+@import url("./components/strip.css");
+@import url("./components/video.css");
+
+
+/* responsive */
+@import url("./responsive/header.css");
+@import url("./responsive/components.css");

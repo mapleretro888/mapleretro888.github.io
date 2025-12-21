@@ -1,0 +1,83 @@
+.strip-wrap {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    translate: 0 -50%;
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    border: 1px solid #ffffff55;
+    background: #ffffff25;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+}
+
+.arrow.left {
+    left: 0;
+}
+
+.arrow.right {
+    right: 0;
+}
+
+.strip {
+    display: flex;
+    gap: 12px;
+    padding: 24px clamp(64px, 10vw, 160px);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    scroll-padding-inline: clamp(64px, 10vw, 160px);
+    align-items: center;
+    justify-content: center;
+}
+
+.strip::-webkit-scrollbar {
+    display: none;
+}
+
+.tile {
+    flex: 0 0 180px;
+    height: 180px;
+    border-radius: 18px;
+    display: grid;
+    place-items: center;
+    background: #5b86cf;
+    color: #dff;
+    font-weight: 800;
+    font-size: 22px;
+    scroll-snap-align: center;
+}
+
+/* ========== 開放職素角色圖 ========== */
+.tile-img {
+    flex: 0 0 auto;
+    /* 由圖片大小決定寬度 */
+    background: transparent;
+    /* 移除背景色 */
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 角色圖片響應式 */
+.tile-img img {
+    width: clamp(140px, 22vw, 240px);
+    /* 等比縮放：手機→小，桌機→約 240px */
+    height: auto;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+/* hover 輕微放大 */
+.tile-img img:hover {
+    transform: scale(1.05);
+}

@@ -1,0 +1,89 @@
+    @media (max-width: 960px) {
+        .nav-center {
+            display: none;
+        }
+
+        /* 先隱藏主選單，改用漢堡展開 */
+        .menu-toggle {
+            display: flex;
+        }
+
+        /* 開啟漢堡時把主選單展開成直欄 */
+        .menu-open .nav-center {
+            display: flex;
+            flex-direction: column;
+            position: absolute;
+            top: 80px;
+            left: 0;
+            right: 0;
+            background: var(--nav);
+            border-top: 1px solid #ffffff22;
+            padding: 10px 0;
+        }
+
+        .menu-open .nav-center>a,
+        .menu-open .nav-center .dropdown>a {
+            text-align: center;
+            padding: 12px 0;
+        }
+
+        /* 下拉改為「內嵌」展開，避免浮層影響點擊 */
+        .menu-open .nav-center .dropdown-menu {
+            position: static;
+            display: block;
+            background: none;
+            border: none;
+            border-radius: 0;
+            padding: 0;
+        }
+
+        .menu-open .nav-center .dropdown-menu a {
+            padding: 10px 20px;
+        }
+
+        /* 開放職素圖片：在 ≤960px 時放大一點點 */
+        .tile-img img {
+            width: clamp(120px, 28vw, 220px);
+        }
+    }
+
+    /* ≤ 768px：調整方塊與按鈕尺寸 */
+    @media (max-width: 768px) {
+        /* .tile {
+        flex: 0 0 45%;
+        height: 120px;
+        font-size: 16px;
+      } */
+
+        .cbtn {
+            width: 36px;
+            height: 36px;
+        }
+
+        .arrow {
+            width: 36px;
+            height: 36px;
+        }
+    }
+
+    /* ≤ 600px：職素圖片再放大，提升可點性 */
+    @media (max-width: 600px) {
+        .tile-img img {
+            width: clamp(140px, 46vw, 260px);
+        }
+    }
+
+    /* ≤ 480px：header 內距與 LOGO 微調 */
+    @media (max-width: 480px) {
+        header {
+            padding: 0 10px;
+        }
+
+        .logo span {
+            display: none;
+        }
+
+        .logo-img {
+            height: 40px;
+        }
+    }

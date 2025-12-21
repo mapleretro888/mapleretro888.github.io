@@ -1,0 +1,9 @@
+:root {
+  --bg: #ffffff;
+  --bg-deep: #2f5fa3;
+  --nav: #ffa42e;
+  --text: #e9f1ff;
+  --muted: #bed3ff80;
+  --pill: #ffd100;
+  --header-height: 80px; /* 新增變數以便統一 main 的 padding-top */
+}

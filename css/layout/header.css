@@ -1,0 +1,190 @@
+header {
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: 80px;
+    /* ↑ 上下放寬 */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+    /* ↑ 左右更舒展 */
+    background: var(--nav);
+    border-bottom: 1px solid #ffffff22;
+    z-index: 100;
+}
+
+/* 左側 LOGO 區：支援圖片與原本的圓徽／文字 */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo-badge {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #6fb1ff;
+    box-shadow: inset 0 0 0 3px #ffffff33;
+}
+
+.logo-img {
+    height: 50px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+}
+
+header {
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: 80px;
+    /* ↑ 上下放寬 */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+    /* ↑ 左右更舒展 */
+    background: var(--nav);
+    border-bottom: 1px solid #ffffff22;
+    z-index: 100;
+  }
+
+  /* 左側 LOGO 區：支援圖片與原本的圓徽／文字 */
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .logo-badge {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #6fb1ff;
+    box-shadow: inset 0 0 0 3px #ffffff33;
+  }
+
+  .logo-img {
+    height: 50px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+  }
+
+  /* 放 PNG 用 */
+
+  /* 中間導覽列 */
+  .nav-center {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+
+  /* 導覽連結的共同高度（避免某一項高低不一致） */
+  .nav-center>a,
+  .nav-center .dropdown>a {
+    display: inline-block;
+    padding: 12px 10px;
+    /* 統一高度 */
+    line-height: 1;
+    border-radius: 14px;
+    font-size: 20px;
+  }
+
+  .nav-center>a:hover,
+  .nav-center .dropdown>a:hover {
+    background: #ffffff18;
+  }
+
+  /* 下拉選單（遊戲下載） */
+  .dropdown {
+    position: relative;
+    display: inline-block;
+    vertical-align: middle;
+  }
+
+  .dropdown>a::after {
+    content: " ▾";
+  }
+
+  /* 小箭頭提示 */
+  .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: none;
+    flex-direction: column;
+    min-width: 180px;
+    padding: 6px 0;
+    background: #FFDD6410;
+    backdrop-filter: blur(3px);
+    border: 1px solid rgba(255, 221, 100, 0.4);
+    border: 1px solid #FFDD6433;
+    border-radius: 10px;
+    z-index: 200;
+  }
+
+  .dropdown-menu a {
+    display: block;
+    padding: 10px 14px;
+    white-space: nowrap;
+    color: var(--text);
+  }
+
+  .dropdown-menu a:hover {
+    background: #ffffff22;
+  }
+
+  .dropdown:hover .dropdown-menu {
+    display: flex;
+  }
+
+  /* 滑過展開 */
+
+  /* 右側社群 icon（圖片版） */
+  .socials {
+    display: flex;
+    gap: 8px;
+  }
+
+  .soc {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff15;
+    border: 1px solid #ffffff30;
+    transition: .2s ease;
+  }
+
+  .soc img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    display: block;
+  }
+
+  .soc:hover {
+    background: #ffffff33;
+    transform: scale(1.05);
+  }
+
+  /* 若你的 icon 是白色線稿可開這行讓深底更清晰： */
+  /* .soc img{ filter:brightness(0) invert(1); } */
+
+  /* 漢堡按鈕（手機） */
+  .menu-toggle {
+    display: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
+    border: 1px solid #ffffff33;
+    background: #ffffff10;
+    color: #fff;
+    font-size: 18px;
+    justify-content: center;
+    align-items: center;
+  }

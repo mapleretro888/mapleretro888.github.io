@@ -1,0 +1,15 @@
+.video-card {
+    width: min(880px, 92vw);
+    margin: 22px auto;
+    padding: 22px;
+    border-radius: 18px;
+    background: #5b86cf;
+    text-align: center;
+}
+
+iframe {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border: 0;
+    border-radius: 12px;
+}

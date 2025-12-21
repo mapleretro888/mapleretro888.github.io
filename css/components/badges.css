@@ -1,0 +1,37 @@
+.pill {
+  display: inline-block;
+  background: var(--pill);
+  color: #1d2b4d;
+  font-weight: 800;
+  font-size: 13px;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.title {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  margin-bottom: 10px;
+}
+
+.fashion-link {
+  /* 顏色設定 */
+  background-color: orange;    /* 橘色背景 */
+  border: 3px solid yellow;    /* 3像素寬的黃色邊框 */
+  color: black;               /* 黑色文字 */
+
+  /* 排版設定 */
+  display: inline-block;      /* 讓超連結像個盒子，才能設定內距 */
+  padding: 10px 20px;         /* 上下 10px，左右 20px 的內距 */
+  text-decoration: none;      /* 移除預設的藍色底線 */
+  font-weight: bold;          /* 文字加粗（選用，讓文字更清晰） */
+  border-radius: 5px;         /* 圓角（選用，增加設計感） */
+}
+
+/* 滑鼠移上去時的效果（選用，增加互動感） */
+.fashion-link:hover {
+  background-color: rgb(255, 251, 0); /* 移上去時背景變深橘色 */
+  cursor: pointer;
+}

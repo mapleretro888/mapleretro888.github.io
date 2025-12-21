@@ -1,0 +1,58 @@
+ @media (max-width: 768px) {
+     .tile {
+         flex: 0 0 45%;
+         height: 120px;
+         font-size: 16px;
+     }
+
+     .cbtn {
+         width: 36px;
+         height: 36px;
+     }
+
+     .arrow {
+         width: 36px;
+         height: 36px;
+     }
+ }
+
+ @media (max-width: 480px) {
+     header {
+         padding: 0 10px;
+     }
+
+     .logo span {
+         display: none;
+     }
+
+     .logo-img {
+         height: 40px;
+     }
+
+     /* 手機縮小 LOGO */
+     .tile {
+         flex: 0 0 42%;
+         height: 100px;
+         font-size: 14px;
+     }
+
+     .pill {
+         font-size: 12px;
+         padding: 4px 8px;
+     }
+
+
+ }
+
+ /* 手機和平板調整 */
+ @media (max-width: 960px) {
+     .tile-img img {
+         width: clamp(120px, 28vw, 220px);
+     }
+ }
+
+ @media (max-width: 600px) {
+     .tile-img img {
+         width: clamp(140px, 46vw, 260px);
+     }
+ }
